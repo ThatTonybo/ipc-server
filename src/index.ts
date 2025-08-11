@@ -12,12 +12,12 @@ const clients: {
   socket: Socket;
 }[] = [];
 
-ipc.config.appspace = 'hop.';
+ipc.config.appspace = 'pygmy.';
 ipc.config.id = 'ipc';
 ipc.config.retry = 1500;
 
 // Handle server
-ipc.serve('/tmp/hop.ipc', () => {
+ipc.serve('/tmp/pygmy.ipc', () => {
   // Listen for "identify" messages
   ipc.server.on(
     'identify',
